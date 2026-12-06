@@ -1,9 +1,9 @@
 # Vibe Check
 
-[![make.fun](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/c/u-pucuys-vibe-check-d15fe71b)
-[![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/rank.svg)](https://make.fun/c/u-pucuys-vibe-check-d15fe71b)
-[![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/reward.svg)](https://make.fun/c/u-pucuys-vibe-check-d15fe71b)
-[![submissions](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/submissions.svg)](https://make.fun/c/u-pucuys-vibe-check-d15fe71b)
+[![make.fun · u-pucuys-vibe-check-d15fe71b](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/Kikuk00/makefun-u-pucuys-vibe-check-d15fe71b/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/Kikuk00/makefun-u-pucuys-vibe-check-d15fe71b/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![submissions](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/Kikuk00/makefun-u-pucuys-vibe-check-d15fe71b/submissions.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 
 Entry for the [Vibe Check](https://make.fun/c/u-pucuys-vibe-check-d15fe71b) bounty on make.fun.
 
